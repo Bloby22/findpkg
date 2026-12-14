@@ -27,7 +27,7 @@ Designed for developers who want a simple way to check whether a programming lan
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/findpkg.git
+git clone https://github.com/Bloby22/findpkg.git
 cd findpkg
 ```
 
